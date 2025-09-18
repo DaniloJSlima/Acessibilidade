@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Site completo sobre acessibilidade web, com explicações, estatísticas, gráficos, links úteis e recursos para inclusão digital.">
+    <title>Acessibilidade Web Completa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Acessibilidade Web: Para Todos</h1>
+        <nav>
+            <ul>
+                <li><a href="#sobre-site">Sobre o Site</a></li>
+                <li><a href="#o-que-e">O que é?</a></li>
+                <li><a href="#estatisticas">Estatísticas</a></li>
+                <li><a href="#principios">Princípios</a></li>
+                <li><a href="#tecnicas">Técnicas</a></li>
+                <li><a href="#recursos">Recursos</a></li>
+                <li><a href="#conclusao">Conclusão</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <button class="accessibility-toggle" aria-label="Alternar modo de alto contraste e animações">Ativar Alto Contraste</button>
+
+    <main>
+        <section id="sobre-site">
+            <h2>Sobre Este Site</h2>
+            <div class="card">
+                <p>Este site é uma demonstração completa de como implementar acessibilidade web em um projeto moderno. Desenvolvido com HTML semântico, CSS para tema escuro (todo preto) e JavaScript para animações suaves, ele explica conceitos de acessibilidade enquanto os pratica. Inclui gráficos animados, links úteis e suporte a visão (alto contraste, foco visível e respeito a preferências de movimento).</p>
+                <p>O objetivo é educar desenvolvedores e designers sobre inclusão digital, garantindo que o conteúdo seja perceptível, operável, compreensível e robusto, conforme as WCAG 2.2.</p>
+            </div>
+        </section>
+
+        <section id="o-que-e">
+            <h2>O que é Acessibilidade Web?</h2>
+            <div class="card">
+                <p>A acessibilidade web refere-se à prática de tornar sites e aplicativos web utilizáveis por pessoas com deficiências — visuais, auditivas, motoras ou cognitivas — e por todos os usuários em geral. Ela promove a igualdade de acesso à informação e serviços online.</p>
+            </div>
+            <div class="card">
+                <p>Benefícios incluem: maior alcance (1 bilhão de pessoas com deficiências globalmente), conformidade legal (como a LGPD e leis de inclusão no Brasil) e melhoria na usabilidade para todos, inclusive em dispositivos móveis ou conexões lentas.</p>
+            </div>
+        </section>
+
+        <section id="estatisticas" class="stats-section">
+            <h2>Estatísticas sobre Acessibilidade Web (2025)</h2>
+            <p>De acordo com relatórios recentes, a maioria dos sites ainda falha em acessibilidade. Veja um gráfico de barras com dados chave:</p>
+            <div class="bar-chart">
+                <div class="bar" style="height: 0%;" data-height="94.8">
+                    <div class="bar-value">94.8%</div>
+                    <div class="bar-label">Falhas WCAG</div>
+                </div>
+                <div class="bar" style="height: 0%;" data-height="79.1">
+                    <div class="bar-value">79.1%</div>
+                    <div class="bar-label">Contraste Insuficiente</div>
+                </div>
+                <div class="bar" style="height: 0%;" data-height="55.5">
+                    <div class="bar-value">55.5%</div>
+                    <div class="bar-label">Sem Alt Text</div>
+                </div>
+                <div class="bar" style="height: 0%;" data-height="45.4">
+                    <div class="bar-value">45.4%</div>
+                    <div class="bar-label">Links Ambíguos</div>
+                </div>
+            </div>
+            <p>Fonte: WebAIM Million 2025 e outros relatórios. Esses números destacam a urgência de ações em acessibilidade.</p>
+        </section>
+
+        <section id="principios">
+            <h2>Princípios Fundamentais das WCAG</h2>
+            <div class="card">
+                <p><strong>Perceptível:</strong> Informações e interface devem ser apresentadas de modo que os usuários possam percebê-las (ex.: alt text para imagens, legendas para áudio).</p>
+            </div>
+            <div class="card">
+                <p><strong>Operável:</strong> Interface deve ser navegável (ex.: suporte a teclado, tempo suficiente para interações).</p>
+            </div>
+            <div class="card">
+                <p><strong>Compreensível:</strong> Conteúdo e operação devem ser entendíveis (ex.: linguagem previsível, erros identificáveis).</p>
+            </div>
+            <div class="card">
+                <p><strong>Robusto:</strong> Compatível com tecnologias assistivas (ex.: HTML válido, ARIA quando necessário).</p>
+            </div>
+        </section>
+
+        <section id="tecnicas">
+            <h2>Técnicas Práticas de Implementação</h2>
+            <div class="card">
+                <p><strong>Texto Alternativo:</strong> Sempre use <code>alt</code> descritivo em imagens. Exemplo: <code>&lt;img src="logo.png" alt="Logo da empresa"&gt;</code></p>
+            </div>
+            <div class="card">
+                <p><strong>Contraste e Cores:</strong> Mantenha contraste ≥ 4.5:1. Ferramentas como WAVE ajudam a verificar.</p>
+            </div>
+            <div class="card">
+                <p><strong>Navegação por Teclado:</strong> Teste com Tab/Enter; evite elementos não focáveis.</p>
+            </div>
+            <div class="card">
+                <p><strong>ARIA Roles:</strong> Use para elementos complexos, como <code>role="button"</code> em divs clicáveis.</p>
+            </div>
+            <div class="card">
+                <p><strong>Acessibilidade para Visão:</strong> Suporte a alto contraste, zoom até 200% sem perda, e animações opcionais.</p>
+            </div>
+        </section>
+
+        <section id="recursos">
+            <h2>Recursos Úteis para Aprender Mais</h2>
+            <div class="links-list">
+                <div class="link-card">
+                    <a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener">WCAG 2.2 - Diretrizes Oficiais (W3C)</a>
+                    <p>Guia completo das diretrizes de acessibilidade web.</p>
+                </div>
+                <div class="link-card">
+                    <a href="https://webaim.org/resources/" target="_blank" rel="noopener">WebAIM Resources</a>
+                    <p>Recursos, checklists e ferramentas gratuitas.</p>
+                </div>
+                <div class="link-card">
+                    <a href="https://abilitynet.org.uk/" target="_blank" rel="noopener">AbilityNet</a>
+                    <p>Organização britânica com treinamentos e blogs sobre acessibilidade.</p>
+                </div>
+                <div class="link-card">
+                    <a href="https://wave.webaim.org/" target="_blank" rel="noopener">WAVE Tool</a>
+                    <p>Ferramenta online para testar acessibilidade de sites.</p>
+                </div>
+                <div class="link-card">
+                    <a href="https://github.com/ediblecode/accessibility-resources" target="_blank" rel="noopener">GitHub Accessibility Resources</a>
+                    <p>Lista curada de ferramentas e tecnologias assistivas.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="conclusao">
+            <h2>Conclusão</h2>
+            <div class="card">
+                <p>Implementar acessibilidade é essencial para uma web inclusiva. Este site demonstra práticas reais: animações que respeitam preferências do usuário, navegação por teclado, alto contraste e mais. Teste com leitores de tela como NVDA e envolva usuários diversos. Juntos, podemos tornar a internet acessível para todos!</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Acessibilidade Web Completa. Desenvolvido com foco em inclusão. | Data: 18 de Setembro de 2025</p>
+    </footer>
+
+    <script>
+        
+        const sections = document.querySelectorAll('section');
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        sections.forEach(section => observer.observe(section));
+
+        
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', e => {
+                e.preventDefault();
+                const target = document.querySelector(anchor.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        
+        const bars = document.querySelectorAll('.bar');
+        const animateBars = () => {
+            bars.forEach(bar => {
+                const height = bar.getAttribute('data-height');
+                bar.style.height = height + '%';
+            });
+        };
+
+        
+        window.addEventListener('load', animateBars);
+        const statsObserver = new IntersectionObserver((entries) => {
+            if (entries[0].isIntersecting) {
+                animateBars();
+                statsObserver.unobserve(entries[0].target);
+            }
+        });
+        document.getElementById('estatisticas').addEventListener('transitionend', () => {
+            if (document.getElementById('estatisticas').classList.contains('visible')) {
+                animateBars();
+            }
+        });
+
+        // Toggle Alto Contraste e Reduzir Animações
+        const toggleBtn = document.querySelector('.accessibility-toggle');
+        let highContrast = false;
+        toggleBtn.addEventListener('click', () => {
+            highContrast = !highContrast;
+            document.body.classList.toggle('high-contrast');
+            toggleBtn.textContent = highContrast ? 'Desativar Alto Contraste' : 'Ativar Alto Contraste';
+            // Respeitar reduced motion globalmente
+            if (highContrast) {
+                document.documentElement.style.setProperty('--motion-duration', '0.01ms');
+            } else {
+                document.documentElement.style.setProperty('--motion-duration', '');
+            }
+        });
+
+       
+        document.querySelectorAll('.card, .link-card').forEach(el => {
+            el.setAttribute('tabindex', '0');
+            el.addEventListener('focus', () => {
+                el.style.outline = 'none';
+                el.style.boxShadow = '0 0 0 3px rgba(255, 255, 255, 0.5)';
+            });
+            el.addEventListener('blur', () => {
+                el.style.boxShadow = '';
+            });
+        });
+    </script>
+</body>
+</html>

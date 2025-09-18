@@ -1,0 +1,260 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #000000;
+            color: #ffffff;
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        header {
+            background-color: #0a0a0a;
+            padding: 2.5rem;
+            text-align: center;
+            border-bottom: 4px solid #333333;
+            position: relative;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        
+        nav {
+            margin: 2rem 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 1.3rem;
+            padding: 0.8rem 1.5rem;
+            border-radius: 10px;
+            background-color: #222222;
+            transition: all 0.4s ease;
+        }
+
+        nav a:hover, nav a:focus {
+            background-color: #444444;
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 5px 15px rgba(255, 255, 255, 0.2);
+        }
+
+        
+        .accessibility-toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background-color: #333333;
+            color: #ffffff;
+            border: 2px solid #555555;
+            padding: 1rem;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .accessibility-toggle:hover, .accessibility-toggle:focus {
+            background-color: #555555;
+            transform: scale(1.1);
+        }
+
+        
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        section {
+            margin-bottom: 4rem;
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 1s ease, transform 1s ease;
+        }
+
+        section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            color: #e0e0e0;
+            text-align: center;
+            animation: slideInRight 0.8s ease-out;
+        }
+
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+            text-align: justify;
+        }
+
+        .card {
+            background-color: #1a1a1a;
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 1.5rem;
+            border: 1px solid #333333;
+            transition: all 0.4s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(255, 255, 255, 0.1);
+            border-color: #555555;
+        }
+
+        
+        .stats-section {
+            text-align: center;
+        }
+
+        .bar-chart {
+            display: flex;
+            justify-content: space-around;
+            align-items: end;
+            height: 300px;
+            margin: 2rem 0;
+            gap: 1rem;
+        }
+
+        .bar {
+            background-color: #444444;
+            width: 60px;
+            border-radius: 5px 5px 0 0;
+            position: relative;
+            transition: height 1.5s ease-out;
+            animation-delay: 0.5s;
+        }
+
+        .bar-label {
+            position: absolute;
+            bottom: -30px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 0.9rem;
+            white-space: nowrap;
+        }
+
+        .bar-value {
+            position: absolute;
+            top: -25px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-weight: bold;
+            color: #ffffff;
+        }
+
+        
+        .links-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+        }
+
+        .link-card {
+            background-color: #1a1a1a;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .link-card a {
+            color: #4a90e2;
+            text-decoration: none;
+            font-size: 1.1rem;
+        }
+
+        .link-card:hover {
+            background-color: #222222;
+            transform: scale(1.02);
+        }
+
+        
+        footer {
+            background-color: #0a0a0a;
+            text-align: center;
+            padding: 2rem;
+            border-top: 4px solid #333333;
+        }
+
+        
+        @keyframes glow {
+            from { text-shadow: 0 0 5px #ffffff; }
+            to { text-shadow: 0 0 20px #ffffff, 0 0 30px #ffffff; }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        
+        body.high-contrast {
+            background-color: #000000 !important;
+            color: #ffffff !important;
+        }
+
+        body.high-contrast .card,
+        body.high-contrast .link-card {
+            background-color: #111111 !important;
+            border-color: #ffffff !important;
+        }
+
+        body.high-contrast h1,
+        body.high-contrast h2,
+        body.high-contrast p {
+            color: #ffffff !important;
+        }
+
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            h2 { font-size: 2rem; }
+            nav ul { flex-direction: column; gap: 1rem; }
+            .bar-chart { flex-direction: column; align-items: center; height: auto; }
+            .bar { width: 300px; height: 40px; margin-bottom: 2rem; }
+            .bar-label { bottom: auto; top: 50%; transform: translateX(-50%) translateY(-50%); writing-mode: vertical-rl; }
+            .bar-value { top: auto; bottom: -25px; }
+        }
+
+        
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        
+        a:focus, button:focus, .card:focus {
+            outline: 4px solid #ffffff;
+            outline-offset: 4px;
+        }
